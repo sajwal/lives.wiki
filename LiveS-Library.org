@@ -1,3 +1,7 @@
+** Things to Do
+- Make pamphlets with categories
+- make pamphlets for all litrature
+
 * LiveS Library
 #+BEGIN_QUOTE
 profile_id : gets the profile id for the current session member !!!
