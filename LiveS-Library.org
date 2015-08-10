@@ -1,4 +1,4 @@
-* Liveshop Library
+* LiveS Library
 #+BEGIN_QUOTE
 profile_id : gets the profile id for the current session member !!!
 #+END_QUOTE
