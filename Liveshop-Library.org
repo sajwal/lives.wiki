@@ -1,2 +1,2 @@
 * Liveshop Library
- #+profile_id : gets the profile id for the current session member !!!
+ profile_id : gets the profile id for the current session member !!!
