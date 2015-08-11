@@ -1,6 +1,7 @@
 ** Things to Do
 - Make pamphlets with categories
 - make pamphlets for all litrature
+- make client conversation module
 
 * LiveS Library
 #+BEGIN_QUOTE
